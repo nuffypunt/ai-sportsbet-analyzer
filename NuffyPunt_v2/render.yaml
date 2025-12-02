@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: nuffy-punt-v2
+    env: python
+    startCommand: python -m src.run_loop
+    buildCommand: "pip install -r requirements.txt"
+    autoDeploy: true
+    plan: free
